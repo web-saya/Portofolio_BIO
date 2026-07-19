@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Saya - Riska M.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+
+           Cream Background: #F7F4EB
+           Matcha Dark (Teks/Kontras): #2C3E2B
+           Matcha Latte Accent: #7A9473
+           Matcha Soft (Nav/Cards): #E4E8E0
+
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        body {
+            background-color: #F7F4EB;
+            color: #2C3E2B;
+            line-height: 1.7;
+        }
+
+        /* Navbar */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 8%;
+            background-color: #E4E8E0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(44, 62, 43, 0.05);
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 700;
+            color: #2C3E2B;
+            letter-spacing: 1px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #2C3E2B;
+            margin-left: 35px;
+            font-weight: 500;
+            font-size: 15px;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: #7A9473;
+        }
+
+        /* Hero Section */
+        .hero {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 80px 8% 100px 8%;
+            max-width: 1200px;
+            margin: 0 auto;
+            gap: 50px;
+        }
+
+        .hero-text {
+            flex: 1;
+        }
+
+        .hero-text .welcome {
+            color: #7A9473;
+            font-weight: 600;
+            font-size: 16px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+            display: inline-block;
+        }
+
+        .hero-text h1 {
+            font-size: 48px;
+            font-weight: 700;
+            color: #2C3E2B;
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+
+        .hero-text p {
+            font-size: 16px;
+            color: #4A5E48;
+            margin-bottom: 35px;
+            max-width: 500px;
+        }
+
+        /* Tombol Estetik */
+        .btn {
+            display: inline-block;
+            padding: 14px 30px;
+            background-color: #7A9473;
+            color: #F7F4EB;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: 600;
+            font-size: 15px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(122, 148, 115, 0.3);
+            text-transform: capitalize;
+        }
+
+        .btn:hover {
+            background-color: #2C3E2B;
+            transform: translateY(-2px);
+        }
+
+        /* Modifikasi Foto */
+        .hero-image {
+            flex: 1;
+            display: flex;
+            justify-content: flex-end;
+        }
+
+        .img-container {
+            width: 380px;
+            height: 380px;
+            border-radius: 40% 60% 60% 40% / 50% 40% 60% 50%;
+            overflow: hidden;
+            border: 8px solid #E4E8E0;
+            box-shadow: 0 15px 30px rgba(44, 62, 43, 0.1);
+            animation: morph 8s ease-in-out infinite alternate;
+        }
+
+        .img-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        @keyframes morph {
+            0% { border-radius: 40% 60% 60% 40% / 50% 40% 60% 50%; }
+            100% { border-radius: 60% 40% 40% 60% / 40% 60% 40% 60%; }
+        }
+
+        /* Tentang Saya Section */
+        .about {
+            background-color: #E4E8E0;
+            padding: 80px 8%;
+            text-align: center;
+        }
+
+        .section-title {
+            font-size: 32px;
+            font-weight: 700;
+            color: #2C3E2B;
+            margin-bottom: 25px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 3px;
+            background-color: #7A9473;
+            margin: 8px auto 0 auto;
+            border-radius: 2px;
+        }
+
+        .about p {
+            max-width: 800px;
+            margin: 0 auto;
+            font-size: 16px;
+            color: #4A5E48;
+        }
+
+        /* Keahlian Section */
+        .skills {
+            padding: 100px 8%;
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .skill-card {
+            background-color: #FFFFFF;
+            padding: 40px 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(44, 62, 43, 0.03);
+            border: 1px solid #E4E8E0;
+            transition: all 0.3s ease;
+            text-align: left;
+        }
+
+        .skill-card:hover {
+            transform: translateY(-5px);
+            border-color: #7A9473;
+            box-shadow: 0 15px 30px rgba(122, 148, 115, 0.1);
+        }
+
+        .skill-icon {
+            font-size: 28px;
+            margin-bottom: 20px;
+            display: inline-block;
+            background-color: #F7F4EB;
+            padding: 12px;
+            border-radius: 12px;
+        }
+
+        .skill-card h3 {
+            font-size: 20px;
+            color: #2C3E2B;
+            margin-bottom: 12px;
+        }
+
+        .skill-card p {
+            font-size: 14px;
+            color: #6B7E69;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #2C3E2B;
+            color: #F7F4EB;
+            text-align: center;
+            padding: 30px;
+            font-size: 14px;
+            letter-spacing: 0.5px;
+        }
+
+        /* Responsif untuk HP */
+        @media (max-width: 768px) {
+            header { padding: 20px 5%; }
+            nav a { margin-left: 20px; font-size: 14px; }
+            .hero {
+                flex-direction: column-reverse;
+                text-align: center;
+                padding: 40px 5%;
+            }
+            .hero-text h1 { font-size: 36px; }
+            .hero-text p { margin: 0 auto 30px auto; }
+            .img-container {
+                width: 280px;
+                height: 280px;
+            }
+            .skills-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    
+    <header>
+        <div class="logo">PORTOFOLIO</div>
+        <nav>
+            <a href="index.html">Beranda</a>
+            <a href="tentang.html">Tentang</a>
+            <a href="portofolio.html">Portofolio</a>
+            <a href="kontak.html">Kontak</a>
+        </nav>
+    </header>
+
+
+    <section class="hero">
+        <div class="hero-text">
+            <span class="welcome">Selamat Datang</span>
+            <h1>Halo, Saya <br><span style="color: #7A9473;">Riska Mukhlisa</span></h1>
+            <p>Saya seorang mahasiswa semester 4 Jurusan Fakultas Teknologi Informasi (FTI) program studi Teknologi Informasi. Selain fokus kuliah di dunia teknologi, saya juga seorang pencinta kucing! 🐾</p>
+            <a href="portofolio.html" class="btn">lihat portofolio</a>
+        </div>
+        <div class="hero-image">
+            <div class="img-container">
+                <img src="fotosaya.jpeg" alt="Foto Profil Riska">
+            </div>
+        </div>
+    </section>
+
+
+    <section class="about" id="tentang">
+        <h2 class="section-title">Tentang Saya</h2>
+        <p>Saat ini saya sedang menempuh perjalanan akademik di semester 4 prodi Teknologi Informasi. Di dunia perkuliahan, saya senang mengeksplorasi logika pemrograman dasar dan konsep teknologi baru. Di luar dunia digital, waktu luang saya biasanya dihabiskan untuk bermain dan merawat kucing kesayangan saya.</p>
+    </section>
+
+
+    <section class="skills" id="keahlian">
+        <h2 class="section-title">Keahlian</h2>
+        <div class="skills-grid">
+            
+
+            <div class="skill-card">
+                <span class="skill-icon">💻</span>
+                <h3>Dasar Pemrograman</h3>
+                <p>Mempelajari dasar logika pemrograman menggunakan Python, HTML untuk struktur web, serta pemahaman algoritma tingkat dasar.</p>
+            </div>
+
+
+            <div class="skill-card">
+                <span class="skill-icon">🗃️</span>
+                <h3>Sistem Basis Data</h3>
+                <p>Memahami konsep dasar perancangan database relasional dan perintah dasar SQL untuk mengelola penyimpanan data.</p>
+            </div>
+
+
+            <div class="skill-card">
+                <span class="skill-icon">✨</span>
+                <h3>Kreativitas & Ideasi</h3>
+                <p>Memiliki rasa ingin tahu yang tinggi, senang mengeksplorasi visual estetik ala Pinterest, serta cepat beradaptasi dengan *tools* baru.</p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <footer>
+        <p>&copy; 2026 | Portofolio Riska Mukhlisa.</p>
+    </footer>
+
+</body>
+</html>
